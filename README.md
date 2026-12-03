@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+### DATE: 03/12/2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -44,9 +44,15 @@
 ![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
 ## Output:
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/eb406e31-1ee4-429a-b99c-e220cf2671f8" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/46a890f2-f0e7-4fd2-8021-d0f49932abfd" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/89ce3486-8147-4194-9621-5794709822b4" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/1a6e69bc-a37c-413a-93bc-0cd2b445a8e7" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/2037e097-920c-4193-b373-6f87c5be5500" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/67a4998b-5e65-4d0c-a4ac-fa87426ba33b" />
 
-### Name:
-### Register Number:
+### Name:Akash J
+### Register Number:26010217
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
